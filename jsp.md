@@ -109,7 +109,7 @@ div {
 	<section class="header">
 		<div class="icon">
 			<a
-				href="http://localhost:8080/exer/homeController?action=search&cid=5"><img
+				href="/exer/homeController?action=search&cid=5"><img
 				alt="" src="images/airbnb.jpg"></a>
 		</div>
 		<div class="air"></div>
@@ -296,7 +296,7 @@ div {
 	<section class="header">
 		<div class="icon">
 			<a
-				href="http://localhost:8080/exer/homeController?action=select&cid=5"><img
+				href="/exer/homeController?action=select&cid=5"><img
 				alt="" src="images/airbnb.jpg"></a>
 		</div>
 		<div class="air"></div>
@@ -595,10 +595,10 @@ button {
 		감사합니다
 	</p>
 	<div>
-	<form action="http://localhost:8080/exer/homeController?action=select&cid=5">
+	<form action="/exer/homeController?action=select&cid=5">
 	<input type="submit" value="메인으로">
 	</form>
-	<form action="http://localhost:8080/exer/homeController?action=select&cid=5">
+	<form action="/exer/homeController?action=select&cid=5">
 	<input type="submit" value = "이전페이지">
 	</form>
 	</div>
@@ -864,7 +864,7 @@ table {
 	<section class="header">
 		<div class="icon">
 			<a
-				href="http://localhost:8080/exer/homeController?action=select&cid=5"><img
+				href="/exer/homeController?action=select&cid=5"><img
 				alt="" src="images/airbnb.jpg"></a>
 		</div>
 		<div class="air"></div>
@@ -1476,7 +1476,7 @@ form {
 <%
 session.invalidate();
 PrintWriter writer = response.getWriter();
-writer.println("<script>alert('로그아웃 되었습니다'); location.href='http://localhost:8080/exer/homeController?action=search&cid=5';</script>");
+writer.println("<script>alert('로그아웃 되었습니다'); location.href='/exer/homeController?action=search&cid=5';</script>");
 writer.close();
 %>
 ```
@@ -1662,7 +1662,7 @@ td {
 		</form>
 		<button class=add>
 			<a
-				href="http://localhost:8080/exer/homeController?action=select&cid=5">home
+				href="/exer/homeController?action=select&cid=5">home
 			</a>
 		</button>
 	</div>
@@ -1722,7 +1722,7 @@ a{
 	<img alt="" src="images/airbnbmark.png">
 	<h1> 예약이 확정되었습니다.</h1>
 	<h2>행복한 여행 되십시오.</h2>
-	<a href="http://localhost:8080/exer/homeController?action=select"><button type="submit" class="btn btn-primary">Home</button></a>
+	<a href="/exer/homeController?action=select"><button type="submit" class="btn btn-primary">Home</button></a>
 </body>
 </html>
 
@@ -1755,7 +1755,7 @@ if (id != null && password != null) {
 		session.setAttribute("id", id);
 		session.setAttribute("password", password);
 		PrintWriter writer = response.getWriter();
-		writer.println("<script>alert('로그인 되었습니다'); location.href='http://localhost:8080/exer/homeController?action=select&cid=5';</script>");	
+		writer.println("<script>alert('로그인 되었습니다'); location.href='/exer/homeController?action=select&cid=5';</script>");	
 		writer.close();
 		response.sendRedirect("airbnbHomeLogin.jsp");
 	} else {
@@ -2030,7 +2030,7 @@ button {
 		<button type="submit" class="btn btn-primary">Logout</button>
 	</form>
 	<form
-		action="http://localhost:8080/exer/homeController?action=select&cid=5">
+		action="/exer/homeController?action=select&cid=5">
 		<button type="submit" class="btn btn-primary">Home</button>
 	</form>
 </body>
