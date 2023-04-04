@@ -25,7 +25,10 @@ String home_id = (String) session.getAttribute("home_id");
 	margin: 0;
 	padding: 0;
 }
+body{
+	margin-bottom: 80px;
 
+}
 .header {
 	display: flex;
 	align-items: center;
@@ -109,12 +112,12 @@ div {
 	<section class="header">
 		<div class="icon">
 			<a
-				href="/exer/homeController?action=search&cid=5"><img
+				href="/exer/homeController?action=search"><img
 				alt="" src="images/airbnb.jpg"></a>
 		</div>
 		<div class="air"></div>
 		<div>
-			<form action="/exer/searchcontroller" method="POST" class="serch">
+			<form action="/exer/UserSignInController" method="get" class="serch">
 				<input type="text" name="search"
 					style="border-radius: 20px; width: 300px;"
 					placeholder="어디든지 | 언제든 일주일 | 게스트추가">
@@ -164,7 +167,7 @@ div {
 	<section class="home">
 		<div>
 			<c:forEach var="home" items="${list}">
-				<form action="/exer/homeInfoController" name="home_id" method="GET"
+				<form action="/exer/UserSignInController" name="home_id" method="GET"
 					class="serch " id="homeinfo">
 					<button type="submit" name="id" value="${home.id}" id="id">
 						<img alt="" src="images/home${home.id}.png"
