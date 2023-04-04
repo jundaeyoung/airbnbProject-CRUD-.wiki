@@ -189,7 +189,7 @@ public class HomeController extends HttpServlet {
 
 </div>
 </details><details>
-<summary>homeInfoController</summary>
+<summary>HomeInfoController</summary>
 <div markdown="1">
 
 ```java
